@@ -1,0 +1,5 @@
+Field Label	            API Name	                Data Type	
+Campaign Name           Campaign_Name__c          Text
+End Date                End_Date__c               Date
+HandsMen Customer       HandsMen_Customer__c      Lookup
+Start Date              Start_Date__c             Date
