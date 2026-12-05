@@ -1,0 +1,5 @@
+Field Label	         API Name	             Data Type	
+Product              Product__c            Master-Detail
+Stock Quantity       Stock_Quantity__c     Number
+Stock Status         Stock_Status__c       Formula (Text)
+Warehouse            Warehouse__c          Text
