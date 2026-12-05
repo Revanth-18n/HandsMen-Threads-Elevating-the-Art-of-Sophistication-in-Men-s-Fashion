@@ -1,0 +1,5 @@
+Field Label	         API Name	            Data Type	
+Order                Order__c             Lookup
+Price                Price__c             Currency
+SKU                  SKU__c               Text
+Stock Quantity       Stock_Quantity__c    Number
