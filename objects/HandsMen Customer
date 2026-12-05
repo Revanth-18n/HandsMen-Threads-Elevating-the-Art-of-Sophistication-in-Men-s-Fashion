@@ -1,0 +1,8 @@
+Field Label	           API Name               Data Type         
+Email	                 Email__c               Email
+FirstName              FirstName__c           Text
+Full Name              Full_Name__c           Formula (Text)
+LastName               LastName__c            Text
+Loyalty Status         Loyalty_Status__c      Picklist
+Phone                  Phone__c               Phone
+Total Purchases        Total_Purchases__c     Number
