@@ -1,0 +1,5 @@
+Field Label	         API Name	              Data Type
+Customer             Customer__c            Lookup
+Quantity             Quantity__c            Number
+Status               Status__c              Picklist
+Total Amount         Total_Amount__c        Number
