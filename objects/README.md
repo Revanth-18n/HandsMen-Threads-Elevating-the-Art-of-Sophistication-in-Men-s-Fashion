@@ -7,7 +7,9 @@ API Name: `HandsMen_Customer__c`
 Purpose: Stores customer details, contact information, purchase history and loyalty status.
 
 Fields:
-- Customer Name
+- FirstName
+- LastName
+- FullName
 - Email
 - Phone
 - Total Purchases
