@@ -22,9 +22,10 @@ API Name: `HandsMen_Product__c`
 Purpose: Stores fashion product information and pricing.
 
 Fields:
-- Product Name
-- Product Price
-- Product Category
+- Order
+- Price
+- SKU
+- Stock Quantity
 
 ## 3. HandsMen Order
 
@@ -34,9 +35,8 @@ Purpose: Maintains customer orders and order details.
 
 Fields:
 - Customer
-- Product
 - Quantity
-- Order Status
+- Status
 - Total Amount
 
 ## 4. Inventory
@@ -45,13 +45,11 @@ API Name: `Inventory__c`
 
 Purpose: Tracks product stock and warehouse information.
 
-| Field Label | API Name | Data Type |
-|---|---|---|
-| Inventory Number | Name | Auto Number |
-| Product | Product__c | Master-Detail |
-| Stock Quantity | Stock_Quantity__c | Number (8,0) |
-| Stock Status | Stock_Status__c | Formula (Text) |
-| Warehouse | Warehouse__c | Text (100) |
+Fields:
+- Product
+- Stock Quantity
+- Stock Status
+- Warehouse
 
 ## 5. Marketing Campaign
 
@@ -61,7 +59,9 @@ Purpose: Maintains marketing campaign information.
 
 Fields:
 - Campaign Name
-- Campaign Number
+- End Date
+- Start Date
+- HandsMen Customer
 - Other configured campaign fields
 
 ## Relationships
